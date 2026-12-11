@@ -1,0 +1,71 @@
+{
+    "Logistic Regression (L2 Regularized)": {
+        "cv_roc_auc_mean": 0.8451278810130767,
+        "cv_roc_auc_std": 0.017490739872280735,
+        "cv_pr_auc_mean": 0.47245372177155637,
+        "cv_pr_auc_std": 0.029743985315268996,
+        "test_roc_auc": 0.8647897063123322,
+        "test_pr_auc": 0.48735457810610544,
+        "test_precision": 0.36019736842105265,
+        "test_recall": 0.8081180811808119,
+        "test_f1": 0.49829351535836175,
+        "test_brier_score": 0.15544657323620084,
+        "test_log_loss": 0.48795406447544776,
+        "confusion_matrix": [
+            [
+                1340,
+                389
+            ],
+            [
+                52,
+                219
+            ]
+        ]
+    },
+    "Random Forest Classifier": {
+        "cv_roc_auc_mean": 0.8387774797918006,
+        "cv_roc_auc_std": 0.018616225257042415,
+        "cv_pr_auc_mean": 0.45514026414094017,
+        "cv_pr_auc_std": 0.03804530051901037,
+        "test_roc_auc": 0.862346043934702,
+        "test_pr_auc": 0.49623429731463675,
+        "test_precision": 0.39138240574506283,
+        "test_recall": 0.8044280442804428,
+        "test_f1": 0.5265700483091788,
+        "test_brier_score": 0.1194658514925211,
+        "test_log_loss": 0.3765708740349332,
+        "confusion_matrix": [
+            [
+                1390,
+                339
+            ],
+            [
+                53,
+                218
+            ]
+        ]
+    },
+    "Histogram Gradient Boosting (GBDT)": {
+        "cv_roc_auc_mean": 0.8333903769416597,
+        "cv_roc_auc_std": 0.017784845721661367,
+        "cv_pr_auc_mean": 0.44901402910754695,
+        "cv_pr_auc_std": 0.03217629476799846,
+        "test_roc_auc": 0.8596185325647356,
+        "test_pr_auc": 0.5009830882184354,
+        "test_precision": 0.5902777777777778,
+        "test_recall": 0.31365313653136534,
+        "test_f1": 0.40963855421686746,
+        "test_brier_score": 0.08705958161839157,
+        "test_log_loss": 0.28632080413167205,
+        "confusion_matrix": [
+            [
+                1670,
+                59
+            ],
+            [
+                186,
+                85
+            ]
+        ]
+    }
+}
